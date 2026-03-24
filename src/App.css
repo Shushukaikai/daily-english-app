@@ -1,0 +1,297 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-page {
+  min-height: 100vh;
+  padding: 16px;
+  background: linear-gradient(to bottom, #f8fafc, #eff6ff);
+}
+
+.container {
+  max-width: 460px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.badge {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.streak {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #475569;
+  font-size: 14px;
+}
+
+h1 {
+  margin: 14px 0 8px;
+  font-size: 30px;
+}
+
+.sub {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 14px 0 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #3b82f6;
+}
+
+.center {
+  text-align: center;
+}
+
+.sentence {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.translation {
+  font-size: 18px;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn,
+.icon-btn {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.btn:disabled,
+.icon-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn.secondary,
+.secondary-icon {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.btn.outline {
+  background: white;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+}
+
+.btn.full {
+  width: 100%;
+  justify-content: center;
+  margin-top: 16px;
+  padding: 14px;
+  font-size: 16px;
+}
+
+.stop-btn,
+.stop-main-btn {
+  background: #dc2626;
+}
+
+.section {
+  margin-top: 20px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.word-card {
+  background: #f8fafc;
+  border-radius: 18px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.word-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.word {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.hint,
+.hint2,
+.result-text,
+.status-msg {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.result-text,
+.status-msg {
+  margin-top: 8px;
+}
+
+.sentence-box {
+  background: #eff6ff;
+  padding: 16px;
+  border-radius: 18px;
+  margin-top: 18px;
+}
+
+.score-row {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.score {
+  font-weight: bold;
+}
+
+.score-badge {
+  background: #64748b;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.score-badge.pass {
+  background: #16a34a;
+}
+
+.praise-box {
+  margin-top: 16px;
+  background: #ecfdf5;
+  color: #047857;
+  border-radius: 18px;
+  padding: 16px;
+  text-align: center;
+}
+
+.praise-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.day-btn {
+  border: none;
+  background: #f1f5f9;
+  color: #475569;
+  padding: 12px 0;
+  border-radius: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.day-active {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.day-done {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.reward-card {
+  background: #fffbeb;
+}
+
+.reward-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.refund-badge {
+  display: inline-block;
+  background: #cbd5e1;
+  color: #334155;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.refund-badge.unlock {
+  background: #16a34a;
+  color: white;
+}
+
+.warning-card {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.warning-row {
+  display: flex;
+  gap: 10px;
+  color: #92400e;
+  align-items: flex-start;
+}
